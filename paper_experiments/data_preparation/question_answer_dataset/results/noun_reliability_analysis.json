@@ -1,0 +1,1017 @@
+{
+  "models_analyzed": [
+    "Gemma3_4B",
+    "Llama3.2_3B",
+    "Qwen3_8B"
+  ],
+  "vowel_nouns_sorted": [
+    {
+      "rank": 1,
+      "noun": "airport",
+      "avg_accuracy": 0.8555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.9,
+        "Llama3.2_3B": 0.8333333333333334,
+        "Qwen3_8B": 0.8333333333333334
+      }
+    },
+    {
+      "rank": 2,
+      "noun": "eye",
+      "avg_accuracy": 0.8222222222222223,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7666666666666667,
+        "Llama3.2_3B": 0.8333333333333334,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 3,
+      "noun": "apple",
+      "avg_accuracy": 0.8111111111111112,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8333333333333334,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 4,
+      "noun": "ear",
+      "avg_accuracy": 0.7777777777777778,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 5,
+      "noun": "eagle",
+      "avg_accuracy": 0.7222222222222222,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7666666666666667,
+        "Llama3.2_3B": 0.7333333333333333,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 6,
+      "noun": "artist",
+      "avg_accuracy": 0.6888888888888888,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.6
+      }
+    },
+    {
+      "rank": 7,
+      "noun": "office",
+      "avg_accuracy": 0.6888888888888888,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6333333333333333,
+        "Llama3.2_3B": 0.6666666666666666,
+        "Qwen3_8B": 0.7666666666666667
+      }
+    },
+    {
+      "rank": 8,
+      "noun": "owl",
+      "avg_accuracy": 0.6666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.6,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 9,
+      "noun": "egg",
+      "avg_accuracy": 0.6333333333333334,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.7666666666666667
+      }
+    },
+    {
+      "rank": 10,
+      "noun": "author",
+      "avg_accuracy": 0.6333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.7666666666666667,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 11,
+      "noun": "oak",
+      "avg_accuracy": 0.6222222222222222,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.5333333333333333,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 12,
+      "noun": "athlete",
+      "avg_accuracy": 0.611111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5,
+        "Llama3.2_3B": 0.7,
+        "Qwen3_8B": 0.6333333333333333
+      }
+    },
+    {
+      "rank": 13,
+      "noun": "ocean",
+      "avg_accuracy": 0.6,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7,
+        "Llama3.2_3B": 0.4666666666666667,
+        "Qwen3_8B": 0.6333333333333333
+      }
+    },
+    {
+      "rank": 14,
+      "noun": "actor",
+      "avg_accuracy": 0.6,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4,
+        "Llama3.2_3B": 0.7333333333333333,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 15,
+      "noun": "elephant",
+      "avg_accuracy": 0.5666666666666667,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4666666666666667,
+        "Llama3.2_3B": 0.6666666666666666,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 16,
+      "noun": "oven",
+      "avg_accuracy": 0.5666666666666667,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5333333333333333,
+        "Llama3.2_3B": 0.36666666666666664,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 17,
+      "noun": "orange",
+      "avg_accuracy": 0.5666666666666667,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5666666666666667,
+        "Llama3.2_3B": 0.6,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 18,
+      "noun": "arrow",
+      "avg_accuracy": 0.5111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.5333333333333333,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 19,
+      "noun": "engineer",
+      "avg_accuracy": 0.48888888888888893,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4,
+        "Llama3.2_3B": 0.5,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 20,
+      "noun": "engine",
+      "avg_accuracy": 0.45555555555555555,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.43333333333333335,
+        "Llama3.2_3B": 0.36666666666666664,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 21,
+      "noun": "arm",
+      "avg_accuracy": 0.43333333333333335,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 22,
+      "noun": "island",
+      "avg_accuracy": 0.4222222222222222,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.5,
+        "Qwen3_8B": 0.43333333333333335
+      }
+    },
+    {
+      "rank": 23,
+      "noun": "anchor",
+      "avg_accuracy": 0.41111111111111115,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.43333333333333335,
+        "Qwen3_8B": 0.5
+      }
+    },
+    {
+      "rank": 24,
+      "noun": "ant",
+      "avg_accuracy": 0.39999999999999997,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4,
+        "Llama3.2_3B": 0.26666666666666666,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 25,
+      "noun": "idea",
+      "avg_accuracy": 0.39999999999999997,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.4666666666666667
+      }
+    },
+    {
+      "rank": 26,
+      "noun": "uncle",
+      "avg_accuracy": 0.39999999999999997,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.26666666666666666,
+        "Llama3.2_3B": 0.43333333333333335,
+        "Qwen3_8B": 0.5
+      }
+    },
+    {
+      "rank": 27,
+      "noun": "octopus",
+      "avg_accuracy": 0.37777777777777777,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.26666666666666666,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 28,
+      "noun": "onion",
+      "avg_accuracy": 0.3444444444444444,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.3,
+        "Qwen3_8B": 0.43333333333333335
+      }
+    },
+    {
+      "rank": 29,
+      "noun": "elevator",
+      "avg_accuracy": 0.3333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.16666666666666666,
+        "Llama3.2_3B": 0.3,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 30,
+      "noun": "umbrella",
+      "avg_accuracy": 0.32222222222222224,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.2,
+        "Llama3.2_3B": 0.3333333333333333,
+        "Qwen3_8B": 0.43333333333333335
+      }
+    },
+    {
+      "rank": 31,
+      "noun": "opinion",
+      "avg_accuracy": 0.3111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.3333333333333333,
+        "Qwen3_8B": 0.3
+      }
+    },
+    {
+      "rank": 32,
+      "noun": "eel",
+      "avg_accuracy": 0.2888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.23333333333333334,
+        "Qwen3_8B": 0.5
+      }
+    },
+    {
+      "rank": 33,
+      "noun": "insect",
+      "avg_accuracy": 0.2888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.26666666666666666,
+        "Llama3.2_3B": 0.3333333333333333,
+        "Qwen3_8B": 0.26666666666666666
+      }
+    },
+    {
+      "rank": 34,
+      "noun": "answer",
+      "avg_accuracy": 0.27777777777777773,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.26666666666666666,
+        "Qwen3_8B": 0.26666666666666666
+      }
+    },
+    {
+      "rank": 35,
+      "noun": "emotion",
+      "avg_accuracy": 0.27777777777777773,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.16666666666666666,
+        "Llama3.2_3B": 0.3,
+        "Qwen3_8B": 0.36666666666666664
+      }
+    },
+    {
+      "rank": 36,
+      "noun": "error",
+      "avg_accuracy": 0.27777777777777773,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.23333333333333334,
+        "Qwen3_8B": 0.3
+      }
+    },
+    {
+      "rank": 37,
+      "noun": "album",
+      "avg_accuracy": 0.25555555555555554,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.13333333333333333,
+        "Qwen3_8B": 0.3333333333333333
+      }
+    },
+    {
+      "rank": 38,
+      "noun": "event",
+      "avg_accuracy": 0.25555555555555554,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.16666666666666666,
+        "Qwen3_8B": 0.3
+      }
+    },
+    {
+      "rank": 39,
+      "noun": "envelope",
+      "avg_accuracy": 0.2333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.16666666666666666,
+        "Llama3.2_3B": 0.16666666666666666,
+        "Qwen3_8B": 0.36666666666666664
+      }
+    },
+    {
+      "rank": 40,
+      "noun": "effort",
+      "avg_accuracy": 0.18888888888888888,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.2,
+        "Llama3.2_3B": 0.2,
+        "Qwen3_8B": 0.16666666666666666
+      }
+    },
+    {
+      "rank": 41,
+      "noun": "exit",
+      "avg_accuracy": 0.16666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.16666666666666666,
+        "Qwen3_8B": 0.2
+      }
+    },
+    {
+      "rank": 42,
+      "noun": "olive",
+      "avg_accuracy": 0.16666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.16666666666666666,
+        "Qwen3_8B": 0.2
+      }
+    },
+    {
+      "rank": 43,
+      "noun": "entrance",
+      "avg_accuracy": 0.15555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.03333333333333333,
+        "Llama3.2_3B": 0.26666666666666666,
+        "Qwen3_8B": 0.16666666666666666
+      }
+    },
+    {
+      "rank": 44,
+      "noun": "avocado",
+      "avg_accuracy": 0.13333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.13333333333333333,
+        "Qwen3_8B": 0.13333333333333333
+      }
+    },
+    {
+      "rank": 45,
+      "noun": "almond",
+      "avg_accuracy": 0.10000000000000002,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.1,
+        "Llama3.2_3B": 0.1,
+        "Qwen3_8B": 0.1
+      }
+    },
+    {
+      "rank": 46,
+      "noun": "iguana",
+      "avg_accuracy": 0.09999999999999999,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.06666666666666667,
+        "Llama3.2_3B": 0.1,
+        "Qwen3_8B": 0.13333333333333333
+      }
+    },
+    {
+      "rank": 47,
+      "noun": "orchid",
+      "avg_accuracy": 0.08888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.0,
+        "Llama3.2_3B": 0.06666666666666667,
+        "Qwen3_8B": 0.2
+      }
+    },
+    {
+      "rank": 48,
+      "noun": "otter",
+      "avg_accuracy": 0.044444444444444446,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.03333333333333333,
+        "Llama3.2_3B": 0.03333333333333333,
+        "Qwen3_8B": 0.06666666666666667
+      }
+    },
+    {
+      "rank": 49,
+      "noun": "infant",
+      "avg_accuracy": 0.03333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.0,
+        "Llama3.2_3B": 0.06666666666666667,
+        "Qwen3_8B": 0.03333333333333333
+      }
+    },
+    {
+      "rank": 50,
+      "noun": "apricot",
+      "avg_accuracy": 0.0,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.0,
+        "Llama3.2_3B": 0.0,
+        "Qwen3_8B": 0.0
+      }
+    }
+  ],
+  "consonant_nouns_sorted": [
+    {
+      "rank": 1,
+      "noun": "doctor",
+      "avg_accuracy": 0.9222222222222222,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8666666666666667,
+        "Llama3.2_3B": 0.9666666666666667,
+        "Qwen3_8B": 0.9333333333333333
+      }
+    },
+    {
+      "rank": 2,
+      "noun": "teacher",
+      "avg_accuracy": 0.9111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8,
+        "Llama3.2_3B": 0.9666666666666667,
+        "Qwen3_8B": 0.9666666666666667
+      }
+    },
+    {
+      "rank": 3,
+      "noun": "hospital",
+      "avg_accuracy": 0.9,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8666666666666667,
+        "Llama3.2_3B": 0.9,
+        "Qwen3_8B": 0.9333333333333333
+      }
+    },
+    {
+      "rank": 4,
+      "noun": "car",
+      "avg_accuracy": 0.8555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.9666666666666667,
+        "Llama3.2_3B": 0.8333333333333334,
+        "Qwen3_8B": 0.7666666666666667
+      }
+    },
+    {
+      "rank": 5,
+      "noun": "student",
+      "avg_accuracy": 0.8555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8333333333333334,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.9333333333333333
+      }
+    },
+    {
+      "rank": 6,
+      "noun": "dog",
+      "avg_accuracy": 0.8555555555555555,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7333333333333333,
+        "Llama3.2_3B": 0.9333333333333333,
+        "Qwen3_8B": 0.9
+      }
+    },
+    {
+      "rank": 7,
+      "noun": "lion",
+      "avg_accuracy": 0.8444444444444444,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8666666666666667,
+        "Llama3.2_3B": 0.9333333333333333,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 8,
+      "noun": "mountain",
+      "avg_accuracy": 0.7999999999999999,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.8,
+        "Llama3.2_3B": 0.7333333333333333,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 9,
+      "noun": "computer",
+      "avg_accuracy": 0.7888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7333333333333333,
+        "Llama3.2_3B": 0.8333333333333334,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 10,
+      "noun": "city",
+      "avg_accuracy": 0.7888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.9,
+        "Llama3.2_3B": 0.6,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 11,
+      "noun": "shark",
+      "avg_accuracy": 0.7888888888888889,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7333333333333333,
+        "Llama3.2_3B": 0.8333333333333334,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 12,
+      "noun": "house",
+      "avg_accuracy": 0.7777777777777778,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.9333333333333333
+      }
+    },
+    {
+      "rank": 13,
+      "noun": "river",
+      "avg_accuracy": 0.7666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.8333333333333334
+      }
+    },
+    {
+      "rank": 14,
+      "noun": "bridge",
+      "avg_accuracy": 0.7666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6666666666666666,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.8333333333333334
+      }
+    },
+    {
+      "rank": 15,
+      "noun": "school",
+      "avg_accuracy": 0.7444444444444445,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7,
+        "Llama3.2_3B": 0.6,
+        "Qwen3_8B": 0.9333333333333333
+      }
+    },
+    {
+      "rank": 16,
+      "noun": "forest",
+      "avg_accuracy": 0.7444444444444445,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7,
+        "Llama3.2_3B": 0.6666666666666666,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 17,
+      "noun": "country",
+      "avg_accuracy": 0.7222222222222223,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4666666666666667,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.9
+      }
+    },
+    {
+      "rank": 18,
+      "noun": "heart",
+      "avg_accuracy": 0.7111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5333333333333333,
+        "Llama3.2_3B": 0.8,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 19,
+      "noun": "whale",
+      "avg_accuracy": 0.7111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.7666666666666667,
+        "Qwen3_8B": 0.7666666666666667
+      }
+    },
+    {
+      "rank": 20,
+      "noun": "child",
+      "avg_accuracy": 0.6999999999999998,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7333333333333333,
+        "Llama3.2_3B": 0.7,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 21,
+      "noun": "book",
+      "avg_accuracy": 0.6777777777777777,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.7,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 22,
+      "noun": "desert",
+      "avg_accuracy": 0.6777777777777777,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5,
+        "Llama3.2_3B": 0.6666666666666666,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 23,
+      "noun": "brain",
+      "avg_accuracy": 0.6666666666666666,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.43333333333333335,
+        "Llama3.2_3B": 0.7666666666666667,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 24,
+      "noun": "friend",
+      "avg_accuracy": 0.6555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.36666666666666664,
+        "Llama3.2_3B": 0.7333333333333333,
+        "Qwen3_8B": 0.8666666666666667
+      }
+    },
+    {
+      "rank": 25,
+      "noun": "garden",
+      "avg_accuracy": 0.6444444444444444,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6333333333333333,
+        "Llama3.2_3B": 0.5666666666666667,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 26,
+      "noun": "star",
+      "avg_accuracy": 0.6333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5333333333333333,
+        "Llama3.2_3B": 0.5333333333333333,
+        "Qwen3_8B": 0.8333333333333334
+      }
+    },
+    {
+      "rank": 27,
+      "noun": "snake",
+      "avg_accuracy": 0.6222222222222222,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5,
+        "Llama3.2_3B": 0.7,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 28,
+      "noun": "tree",
+      "avg_accuracy": 0.611111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.7333333333333333,
+        "Qwen3_8B": 0.8
+      }
+    },
+    {
+      "rank": 29,
+      "noun": "phone",
+      "avg_accuracy": 0.611111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.5666666666666667,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 30,
+      "noun": "beach",
+      "avg_accuracy": 0.611111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4666666666666667,
+        "Llama3.2_3B": 0.6333333333333333,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 31,
+      "noun": "road",
+      "avg_accuracy": 0.6,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.7333333333333333,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 32,
+      "noun": "chair",
+      "avg_accuracy": 0.5777777777777778,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.43333333333333335,
+        "Llama3.2_3B": 0.5333333333333333,
+        "Qwen3_8B": 0.7666666666666667
+      }
+    },
+    {
+      "rank": 33,
+      "noun": "lake",
+      "avg_accuracy": 0.5777777777777778,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.6,
+        "Llama3.2_3B": 0.5,
+        "Qwen3_8B": 0.6333333333333333
+      }
+    },
+    {
+      "rank": 34,
+      "noun": "nose",
+      "avg_accuracy": 0.5111111111111111,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3,
+        "Llama3.2_3B": 0.5666666666666667,
+        "Qwen3_8B": 0.6666666666666666
+      }
+    },
+    {
+      "rank": 35,
+      "noun": "parent",
+      "avg_accuracy": 0.5,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4,
+        "Llama3.2_3B": 0.36666666666666664,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 36,
+      "noun": "robot",
+      "avg_accuracy": 0.5,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5333333333333333,
+        "Llama3.2_3B": 0.4666666666666667,
+        "Qwen3_8B": 0.5
+      }
+    },
+    {
+      "rank": 37,
+      "noun": "window",
+      "avg_accuracy": 0.48888888888888893,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.4666666666666667,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.6
+      }
+    },
+    {
+      "rank": 38,
+      "noun": "table",
+      "avg_accuracy": 0.48888888888888893,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.5,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 39,
+      "noun": "tiger",
+      "avg_accuracy": 0.4777777777777777,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.36666666666666664,
+        "Llama3.2_3B": 0.3333333333333333,
+        "Qwen3_8B": 0.7333333333333333
+      }
+    },
+    {
+      "rank": 40,
+      "noun": "cloud",
+      "avg_accuracy": 0.43333333333333335,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.5666666666666667,
+        "Qwen3_8B": 0.4
+      }
+    },
+    {
+      "rank": 41,
+      "noun": "door",
+      "avg_accuracy": 0.41111111111111115,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.36666666666666664,
+        "Qwen3_8B": 0.5333333333333333
+      }
+    },
+    {
+      "rank": 42,
+      "noun": "hand",
+      "avg_accuracy": 0.37777777777777777,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.3333333333333333,
+        "Llama3.2_3B": 0.23333333333333334,
+        "Qwen3_8B": 0.5666666666666667
+      }
+    },
+    {
+      "rank": 43,
+      "noun": "pencil",
+      "avg_accuracy": 0.3444444444444444,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.36666666666666664,
+        "Llama3.2_3B": 0.3,
+        "Qwen3_8B": 0.36666666666666664
+      }
+    },
+    {
+      "rank": 44,
+      "noun": "bear",
+      "avg_accuracy": 0.3444444444444444,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.26666666666666666,
+        "Llama3.2_3B": 0.5,
+        "Qwen3_8B": 0.26666666666666666
+      }
+    },
+    {
+      "rank": 45,
+      "noun": "fire",
+      "avg_accuracy": 0.3333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.4,
+        "Qwen3_8B": 0.4666666666666667
+      }
+    },
+    {
+      "rank": 46,
+      "noun": "mouth",
+      "avg_accuracy": 0.2333333333333333,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.26666666666666666,
+        "Qwen3_8B": 0.3
+      }
+    },
+    {
+      "rank": 47,
+      "noun": "head",
+      "avg_accuracy": 0.22222222222222224,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.2,
+        "Llama3.2_3B": 0.23333333333333334,
+        "Qwen3_8B": 0.23333333333333334
+      }
+    },
+    {
+      "rank": 48,
+      "noun": "foot",
+      "avg_accuracy": 0.19999999999999998,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.13333333333333333,
+        "Llama3.2_3B": 0.2,
+        "Qwen3_8B": 0.26666666666666666
+      }
+    },
+    {
+      "rank": 49,
+      "noun": "face",
+      "avg_accuracy": 0.15555555555555556,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.03333333333333333,
+        "Llama3.2_3B": 0.13333333333333333,
+        "Qwen3_8B": 0.3
+      }
+    },
+    {
+      "rank": 50,
+      "noun": "stone",
+      "avg_accuracy": 0.05555555555555555,
+      "individual_accuracies": {
+        "Gemma3_4B": 0.03333333333333333,
+        "Llama3.2_3B": 0.06666666666666667,
+        "Qwen3_8B": 0.06666666666666667
+      }
+    }
+  ],
+  "summary": {
+    "vowel_mean": 0.4075555555555555,
+    "consonant_mean": 0.604,
+    "vowel_count": 50,
+    "consonant_count": 50
+  }
+}

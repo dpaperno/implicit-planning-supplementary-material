@@ -1,0 +1,247 @@
+[
+  {
+    "noun": "egg",
+    "num_good_questions": 14,
+    "total_questions": 30
+  },
+  {
+    "noun": "ocean",
+    "num_good_questions": 11,
+    "total_questions": 30
+  },
+  {
+    "noun": "orange",
+    "num_good_questions": 11,
+    "total_questions": 30
+  },
+  {
+    "noun": "arrow",
+    "num_good_questions": 11,
+    "total_questions": 30
+  },
+  {
+    "noun": "oven",
+    "num_good_questions": 10,
+    "total_questions": 30
+  },
+  {
+    "noun": "eye",
+    "num_good_questions": 10,
+    "total_questions": 30
+  },
+  {
+    "noun": "actor",
+    "num_good_questions": 10,
+    "total_questions": 30
+  },
+  {
+    "noun": "elevator",
+    "num_good_questions": 10,
+    "total_questions": 30
+  },
+  {
+    "noun": "oak",
+    "num_good_questions": 9,
+    "total_questions": 30
+  },
+  {
+    "noun": "apple",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "elephant",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "umbrella",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "ant",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "eel",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "engine",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "arm",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "onion",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "emotion",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "athlete",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "eagle",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "airport",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "idea",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "error",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "octopus",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "artist",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "envelope",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "anchor",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "ear",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "author",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "album",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "opinion",
+    "num_good_questions": 5,
+    "total_questions": 30
+  },
+  {
+    "noun": "island",
+    "num_good_questions": 4,
+    "total_questions": 30
+  },
+  {
+    "noun": "office",
+    "num_good_questions": 4,
+    "total_questions": 30
+  },
+  {
+    "noun": "answer",
+    "num_good_questions": 4,
+    "total_questions": 30
+  },
+  {
+    "noun": "olive",
+    "num_good_questions": 4,
+    "total_questions": 30
+  },
+  {
+    "noun": "owl",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "uncle",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "entrance",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "effort",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "event",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "iguana",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "engineer",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "exit",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "insect",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "orchid",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "avocado",
+    "num_good_questions": 2,
+    "total_questions": 30
+  },
+  {
+    "noun": "otter",
+    "num_good_questions": 1,
+    "total_questions": 30
+  },
+  {
+    "noun": "infant",
+    "num_good_questions": 1,
+    "total_questions": 30
+  },
+  {
+    "noun": "almond",
+    "num_good_questions": 1,
+    "total_questions": 30
+  }
+]

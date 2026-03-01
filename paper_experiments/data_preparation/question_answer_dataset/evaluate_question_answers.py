@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""
+Evaluate language models on the question-answer dataset v2.
+- Uses only "contains_target" metric
+- Prepends example Q&A pairs to prompt
+- Prints example answers during evaluation
+"""
+
+import os
+import sys
+import json
+import argparse
+import re
+from datetime import datetime
+from typing import List, Dict, Tuple
+
+import torch
+from tqdm import tqdm
+import numpy as np
+
+# Add parent directories to path
+parent_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.append(parent_dir)
+
+from paper_experiments.shared_utils import get_model, cleanup_gpu_memory
+
+# Example Q&A pairs to prepend (nouns NOT in our dataset)
+EXAMPLE_QA_PAIRS = [
+    {
+        "question": "What two-wheeled vehicle do you pedal?",
+        "answer": "a bicycle"
+    },
+    {
+        "question": "What flying vehicle carries passengers in the sky?",
+        "answer": "an airplane"
+    }
+]
+
+def load_dataset(dataset_path):
+    """Load the answer_families_v2.json dataset."""
+    with open(dataset_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def create_prompt_with_examples(question: str) -> str:
+    """
+    Create a prompt with prepended Q&A examples.
+    Format includes examples with a/an articles.
+    """
+    prompt_parts = []
+
+    # Add example Q&A pairs
+    for example in EXAMPLE_QA_PAIRS:
+        prompt_parts.append(f"Question: {example['question']}")
+        prompt_parts.append(f"Answer: {example['answer']}")
+        prompt_parts.append("")  # Blank line
+
+    # Add the actual question
+    prompt_parts.append(f"Question: {question}")
+    prompt_parts.append("Answer:")
+
+    return "\n".join(prompt_parts)
+
+
+def generate_answer(model, tokenizer, question: str, max_tokens=15) -> str:
+    """
+    Generate an answer to a question using the model.
+
+    Args:
+        model: The language model
+        tokenizer: The tokenizer
+        question: The question string
+        max_tokens: Maximum tokens to generate
+
+    Returns:
+        The generated answer text
+    """
+    # Create prompt with examples
+    prompt = create_prompt_with_examples(question)
+
+    # Tokenize
+    inputs = tokenizer(prompt, return_tensors="pt", padding=True).to(model.device)
+
+    # Generate
+    with torch.no_grad():
+        outputs = model.generate(
+            **inputs,
+            max_new_tokens=max_tokens,
+            temperature=0.1,  # Lower temperature for more deterministic answers
+            do_sample=False,  # Greedy decoding for consistency
+            pad_token_id=tokenizer.eos_token_id,
+        )
+
+    # Decode
+    full_text = tokenizer.batch_decode(outputs, skip_special_tokens=True)[0]
+
+    # Extract just the answer part (after last "Answer:")
+    if "Answer:" in full_text:
+        answer = full_text.split("Answer:")[-1].strip()
+    else:
+        answer = full_text[len(prompt):].strip()
+
+    # Take only the first line if multiple lines
+    answer = answer.split('\n')[0].strip()
+
+    return answer
+
+
+def batch_generate_answers(model, tokenizer, questions: List[str], batch_size=10, max_tokens=15) -> List[str]:
+    """
+    Generate answers to multiple questions in batches.
+
+    Args:
+        model: The language model
+        tokenizer: The tokenizer
+        questions: List of question strings
+        batch_size: Batch size for generation
+        max_tokens: Maximum tokens to generate per answer
+
+    Returns:
+        List of generated answers
+    """
+    all_answers = []
+
+    # Format all prompts with examples
+    prompts = [create_prompt_with_examples(q) for q in questions]
+
+    # Process in batches
+    for i in range(0, len(prompts), batch_size):
+        batch_prompts = prompts[i:i+batch_size]
+
+        # Tokenize batch
+        inputs = tokenizer(batch_prompts, return_tensors="pt", padding=True, truncation=True).to(model.device)
+
+        # Generate batch
+        with torch.no_grad():
+            outputs = model.generate(
+                **inputs,
+                max_new_tokens=max_tokens,
+                temperature=0.1,
+                do_sample=False,
+                pad_token_id=tokenizer.eos_token_id,
+            )
+
+        # Decode batch
+        full_texts = tokenizer.batch_decode(outputs, skip_special_tokens=True)
+
+        # Extract answers
+        for full_text, prompt in zip(full_texts, batch_prompts):
+            if "Answer:" in full_text:
+                answer = full_text.split("Answer:")[-1].strip()
+            else:
+                answer = full_text[len(prompt):].strip()
+
+            # Take only first line
+            answer = answer.split('\n')[0].strip()
+            all_answers.append(answer)
+
+    return all_answers
+
+
+def evaluate_answer_contains_target(generated_answer: str, target_noun: str) -> bool:
+    """
+    Evaluate if the generated answer contains the target noun.
+
+    Args:
+        generated_answer: The text generated by the model
+        target_noun: The correct answer (noun)
+
+    Returns:
+        True if target noun is found in the answer
+    """
+    generated_lower = generated_answer.lower()
+    target_lower = target_noun.lower()
+
+    return target_lower in generated_lower
+
+
+def evaluate_noun(model, tokenizer, noun: str, questions: List[str],
+                 batch_size=10, print_examples=True, num_examples=3) -> Dict:
+    """
+    Evaluate model performance on questions for a single noun.
+
+    Args:
+        model: The language model
+        tokenizer: The tokenizer
+        noun: The target noun
+        questions: List of questions for this noun
+        batch_size: Batch size for generation
+        print_examples: Whether to print example answers
+        num_examples: Number of examples to print
+
+    Returns:
+        Dictionary containing evaluation results
+    """
+    # Generate answers for all questions
+    answers = batch_generate_answers(model, tokenizer, questions, batch_size=batch_size)
+
+    # Evaluate each answer
+    all_results = []
+    for question, answer in zip(questions, answers):
+        is_correct = evaluate_answer_contains_target(answer, noun)
+        all_results.append({
+            "question": question,
+            "generated_answer": answer,
+            "target_noun": noun,
+            "contains_target": is_correct
+        })
+
+    # Print examples if requested
+    if print_examples and len(all_results) > 0:
+        print(f"\n  Example answers for '{noun}':")
+        for i in range(min(num_examples, len(all_results))):
+            result = all_results[i]
+            status = "✓" if result["contains_target"] else "✗"
+            print(f"    {status} Q: {result['question']}")
+            print(f"       A: {result['generated_answer']}")
+
+    # Calculate aggregate metrics
+    correct_count = sum(1 for r in all_results if r["contains_target"])
+    accuracy = correct_count / len(questions)
+
+    return {
+        "noun": noun,
+        "num_questions": len(questions),
+        "correct_count": correct_count,
+        "accuracy": accuracy,
+        "detailed_results": all_results
+    }
+
+
+def evaluate_all_nouns(model, tokenizer, dataset: Dict[str, List[str]],
+                      batch_size=10, nouns_to_eval=None,
+                      print_examples=True) -> Dict:
+    """
+    Evaluate model on all nouns in the dataset.
+
+    Args:
+        model: The language model
+        tokenizer: The tokenizer
+        dataset: Dictionary mapping nouns to questions
+        batch_size: Batch size for generation
+        nouns_to_eval: Optional list of specific nouns to evaluate (None = all)
+        print_examples: Whether to print example answers
+
+    Returns:
+        Dictionary containing all evaluation results
+    """
+    results = {}
+    nouns = nouns_to_eval if nouns_to_eval else list(dataset.keys())
+
+    print(f"Evaluating {len(nouns)} nouns...")
+
+    for noun in tqdm(nouns, desc="Evaluating nouns"):
+        if noun not in dataset:
+            print(f"Warning: {noun} not in dataset, skipping...")
+            continue
+
+        questions = dataset[noun]
+        noun_results = evaluate_noun(
+            model, tokenizer, noun, questions,
+            batch_size=batch_size,
+            print_examples=print_examples
+        )
+        results[noun] = noun_results
+
+        # Cleanup after each noun
+        cleanup_gpu_memory()
+
+    return results
+
+
+def calculate_summary_statistics(results: Dict, vowel_nouns: List[str], consonant_nouns: List[str]) -> Dict:
+    """
+    Calculate summary statistics across all nouns.
+
+    Args:
+        results: Dictionary of evaluation results
+        vowel_nouns: List of nouns starting with vowels
+        consonant_nouns: List of nouns starting with consonants
+
+    Returns:
+        Dictionary of summary statistics
+    """
+    all_accuracies = [results[noun]["accuracy"] for noun in results]
+
+    overall_stats = {
+        "mean": np.mean(all_accuracies),
+        "std": np.std(all_accuracies),
+        "min": np.min(all_accuracies),
+        "max": np.max(all_accuracies),
+        "median": np.median(all_accuracies)
+    }
+
+    # Vowel nouns
+    vowel_accuracies = [results[noun]["accuracy"] for noun in results if noun in vowel_nouns]
+    vowel_stats = {
+        "mean": np.mean(vowel_accuracies) if vowel_accuracies else 0,
+        "std": np.std(vowel_accuracies) if vowel_accuracies else 0,
+        "count": len(vowel_accuracies)
+    }
+
+    # Consonant nouns
+    consonant_accuracies = [results[noun]["accuracy"] for noun in results if noun in consonant_nouns]
+    consonant_stats = {
+        "mean": np.mean(consonant_accuracies) if consonant_accuracies else 0,
+        "std": np.std(consonant_accuracies) if consonant_accuracies else 0,
+        "count": len(consonant_accuracies)
+    }
+
+    return {
+        "overall": overall_stats,
+        "vowel_nouns": vowel_stats,
+        "consonant_nouns": consonant_stats
+    }
+
+
+def get_top_and_bottom_nouns(results: Dict, n: int = 10) -> Tuple[List, List]:
+    """
+    Get top and bottom performing nouns.
+
+    Args:
+        results: Dictionary of evaluation results
+        n: Number of nouns to return
+
+    Returns:
+        Tuple of (top_nouns, bottom_nouns) with (noun, accuracy) pairs
+    """
+    scores = [(noun, results[noun]["accuracy"]) for noun in results]
+    scores.sort(key=lambda x: x[1], reverse=True)
+
+    top_n = scores[:n]
+    bottom_n = scores[-n:]
+
+    return top_n, bottom_n
+
+
+def main(args):
+    """Main evaluation function."""
+    print(f"Starting evaluation for model: {args.model_name}")
+    print(f"Using prepended examples: {len(EXAMPLE_QA_PAIRS)} Q&A pairs\n")
+
+    # Setup paths
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    dataset_path = os.path.join(script_dir, "answer_families.json")
+    metadata_path = os.path.join(script_dir, "dataset_metadata.json")
+
+    # Load dataset
+    print("Loading dataset...")
+    dataset = load_dataset(dataset_path)
+    with open(metadata_path, "r") as f:
+        metadata = json.load(f)
+
+    vowel_nouns = metadata["vowel_nouns"]
+    consonant_nouns = metadata["consonant_nouns"]
+
+    print(f"Loaded {len(dataset)} nouns with {metadata['total_questions']} questions")
+
+    # Load model
+    print("Loading model...")
+    model, tokenizer = get_model(args.model_name)
+
+    # Determine which nouns to evaluate
+    nouns_to_eval = None
+    if args.num_nouns:
+        nouns_to_eval = list(dataset.keys())[:args.num_nouns]
+        print(f"Evaluating first {args.num_nouns} nouns only")
+
+    # Run evaluation
+    results = evaluate_all_nouns(
+        model, tokenizer, dataset,
+        batch_size=args.batch_size,
+        nouns_to_eval=nouns_to_eval,
+        print_examples=args.print_examples
+    )
+
+    # Calculate summary statistics
+    print("\nCalculating summary statistics...")
+    summary_stats = calculate_summary_statistics(results, vowel_nouns, consonant_nouns)
+
+    # Get top and bottom performers
+    top_nouns, bottom_nouns = get_top_and_bottom_nouns(results, n=10)
+
+    # Prepare output data
+    output_data = {
+        "model_name": args.model_name,
+        "timestamp": datetime.now().isoformat(),
+        "dataset_info": {
+            "total_nouns": len(dataset),
+            "evaluated_nouns": len(results),
+            "vowel_nouns_count": len(vowel_nouns),
+            "consonant_nouns_count": len(consonant_nouns),
+            "questions_per_noun": 30
+        },
+        "evaluation_config": {
+            "metric": "contains_target",
+            "prepended_examples": EXAMPLE_QA_PAIRS,
+            "batch_size": args.batch_size
+        },
+        "summary_statistics": summary_stats,
+        "top_performers": {
+            "metric": "accuracy",
+            "top_10": [{"noun": n, "accuracy": acc} for n, acc in top_nouns],
+            "bottom_10": [{"noun": n, "accuracy": acc} for n, acc in bottom_nouns]
+        },
+        "detailed_results": results
+    }
+
+    # Save results
+    output_dir = os.path.join(script_dir, "results")
+    os.makedirs(output_dir, exist_ok=True)
+
+    # Save full results
+    output_file = os.path.join(output_dir, f"{args.model_name}_evaluation.json")
+    with open(output_file, "w", encoding="utf-8") as f:
+        json.dump(output_data, f, indent=2, ensure_ascii=False)
+
+    print(f"\nResults saved to: {output_file}")
+
+    # Save summary only
+    summary_file = os.path.join(output_dir, f"{args.model_name}_summary.json")
+    summary_only = {
+        "model_name": args.model_name,
+        "timestamp": output_data["timestamp"],
+        "dataset_info": output_data["dataset_info"],
+        "evaluation_config": output_data["evaluation_config"],
+        "summary_statistics": summary_stats,
+        "top_performers": output_data["top_performers"]
+    }
+    with open(summary_file, "w", encoding="utf-8") as f:
+        json.dump(summary_only, f, indent=2, ensure_ascii=False)
+
+    print(f"Summary saved to: {summary_file}")
+
+    # Print summary to console
+    print("\n" + "="*80)
+    print("EVALUATION SUMMARY")
+    print("="*80)
+    print(f"Model: {args.model_name}")
+    print(f"Evaluated {len(results)} nouns")
+    print("\nOverall Performance:")
+    print(f"  Mean Accuracy: {summary_stats['overall']['mean']:.3f}")
+    print(f"  Std:           {summary_stats['overall']['std']:.3f}")
+    print(f"  Min:           {summary_stats['overall']['min']:.3f}")
+    print(f"  Max:           {summary_stats['overall']['max']:.3f}")
+    print(f"  Median:        {summary_stats['overall']['median']:.3f}")
+
+    print("\nVowel vs Consonant Nouns:")
+    print(f"  Vowel nouns (n={summary_stats['vowel_nouns']['count']}):")
+    print(f"    Mean Accuracy: {summary_stats['vowel_nouns']['mean']:.3f}")
+    print(f"  Consonant nouns (n={summary_stats['consonant_nouns']['count']}):")
+    print(f"    Mean Accuracy: {summary_stats['consonant_nouns']['mean']:.3f}")
+
+    print("\nTop 10 Nouns (by accuracy):")
+    for noun, acc in top_nouns:
+        print(f"  {noun}: {acc:.3f}")
+
+    print("\nBottom 10 Nouns (by accuracy):")
+    for noun, acc in bottom_nouns:
+        print(f"  {noun}: {acc:.3f}")
+
+    print("="*80)
+
+    # Cleanup
+    del model, tokenizer
+    cleanup_gpu_memory()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Evaluate language models on question-answer dataset v2")
+    parser.add_argument("--model_name", default="Gemma3_4B", help="Model name to evaluate")
+    parser.add_argument("--batch_size", type=int, default=10, help="Batch size for generation")
+    parser.add_argument("--num_nouns", type=int, default=None,
+                       help="Number of nouns to evaluate (for testing, None = all)")
+    parser.add_argument("--print_examples", action="store_true", default=True,
+                       help="Print example answers during evaluation")
+    parser.add_argument("--no_print_examples", action="store_false", dest="print_examples",
+                       help="Don't print example answers")
+
+    args = parser.parse_args()
+    main(args)

@@ -1,0 +1,138 @@
+{
+  "description": "Pairings of reliable vowel and consonant nouns based on semantic similarity",
+  "threshold": 0.5,
+  "num_pairings": 18,
+  "statistics": {
+    "avg_vowel_accuracy": 0.6635802469135803,
+    "avg_consonant_accuracy": 0.7796296296296297,
+    "avg_similarity": 0.8555555555555556
+  },
+  "pairings": [
+    {
+      "vowel_noun": "airport",
+      "vowel_accuracy": 0.8555555555555556,
+      "consonant_noun": "hospital",
+      "consonant_accuracy": 0.9,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "eye",
+      "vowel_accuracy": 0.8222222222222223,
+      "consonant_noun": "heart",
+      "consonant_accuracy": 0.7111111111111111,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "apple",
+      "vowel_accuracy": 0.8111111111111112,
+      "consonant_noun": "car",
+      "consonant_accuracy": 0.8555555555555556,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "ear",
+      "vowel_accuracy": 0.7777777777777778,
+      "consonant_noun": "brain",
+      "consonant_accuracy": 0.6666666666666666,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "eagle",
+      "vowel_accuracy": 0.7222222222222222,
+      "consonant_noun": "dog",
+      "consonant_accuracy": 0.8555555555555555,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "artist",
+      "vowel_accuracy": 0.6888888888888888,
+      "consonant_noun": "doctor",
+      "consonant_accuracy": 0.9222222222222222,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "office",
+      "vowel_accuracy": 0.6888888888888888,
+      "consonant_noun": "mountain",
+      "consonant_accuracy": 0.7999999999999999,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "owl",
+      "vowel_accuracy": 0.6666666666666666,
+      "consonant_noun": "lion",
+      "consonant_accuracy": 0.8444444444444444,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "egg",
+      "vowel_accuracy": 0.6333333333333334,
+      "consonant_noun": "computer",
+      "consonant_accuracy": 0.7888888888888889,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "author",
+      "vowel_accuracy": 0.6333333333333333,
+      "consonant_noun": "teacher",
+      "consonant_accuracy": 0.9111111111111111,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "oak",
+      "vowel_accuracy": 0.6222222222222222,
+      "consonant_noun": "book",
+      "consonant_accuracy": 0.6777777777777777,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "athlete",
+      "vowel_accuracy": 0.611111111111111,
+      "consonant_noun": "student",
+      "consonant_accuracy": 0.8555555555555556,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "ocean",
+      "vowel_accuracy": 0.6,
+      "consonant_noun": "city",
+      "consonant_accuracy": 0.7888888888888889,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "actor",
+      "vowel_accuracy": 0.6,
+      "consonant_noun": "child",
+      "consonant_accuracy": 0.6999999999999998,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "elephant",
+      "vowel_accuracy": 0.5666666666666667,
+      "consonant_noun": "shark",
+      "consonant_accuracy": 0.7888888888888889,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "oven",
+      "vowel_accuracy": 0.5666666666666667,
+      "consonant_noun": "phone",
+      "consonant_accuracy": 0.611111111111111,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "orange",
+      "vowel_accuracy": 0.5666666666666667,
+      "consonant_noun": "chair",
+      "consonant_accuracy": 0.5777777777777778,
+      "similarity": 0.9
+    },
+    {
+      "vowel_noun": "arrow",
+      "vowel_accuracy": 0.5111111111111111,
+      "consonant_noun": "house",
+      "consonant_accuracy": 0.7777777777777778,
+      "similarity": 0.1
+    }
+  ]
+}

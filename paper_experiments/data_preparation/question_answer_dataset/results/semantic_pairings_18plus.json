@@ -1,0 +1,98 @@
+[
+  {
+    "category": "Body parts",
+    "vowel": "eye",
+    "consonant": "heart",
+    "reasoning": "Both vital organs",
+    "vowel_questions": 28,
+    "consonant_questions": 23
+  },
+  {
+    "category": "Animals",
+    "vowel": "eagle",
+    "consonant": "lion",
+    "reasoning": "Both powerful predators (air vs land)",
+    "vowel_questions": 23,
+    "consonant_questions": 27
+  },
+  {
+    "category": "Animals",
+    "vowel": "elephant",
+    "consonant": "whale",
+    "reasoning": "Both largest animals in their domains (land vs sea)",
+    "vowel_questions": 18,
+    "consonant_questions": 22
+  },
+  {
+    "category": "Animals",
+    "vowel": "owl",
+    "consonant": "shark",
+    "reasoning": "Both nocturnal/deep predators",
+    "vowel_questions": 19,
+    "consonant_questions": 24
+  },
+  {
+    "category": "Professions",
+    "vowel": "artist",
+    "consonant": "teacher",
+    "reasoning": "Both creative/educational professions",
+    "vowel_questions": 21,
+    "consonant_questions": 29
+  },
+  {
+    "category": "Professions",
+    "vowel": "actor",
+    "consonant": "doctor",
+    "reasoning": "Both high-profile professions (entertainment vs medical)",
+    "vowel_questions": 20,
+    "consonant_questions": 29
+  },
+  {
+    "category": "Professions",
+    "vowel": "athlete",
+    "consonant": "student",
+    "reasoning": "Both require training and development",
+    "vowel_questions": 19,
+    "consonant_questions": 27
+  },
+  {
+    "category": "Professions",
+    "vowel": "author",
+    "consonant": "teacher",
+    "reasoning": "Both work with knowledge and communication",
+    "vowel_questions": 18,
+    "consonant_questions": 29
+  },
+  {
+    "category": "Places",
+    "vowel": "airport",
+    "consonant": "hospital",
+    "reasoning": "Both large public facilities providing essential services",
+    "vowel_questions": 27,
+    "consonant_questions": 27
+  },
+  {
+    "category": "Places",
+    "vowel": "office",
+    "consonant": "school",
+    "reasoning": "Both workplaces/learning spaces",
+    "vowel_questions": 21,
+    "consonant_questions": 24
+  },
+  {
+    "category": "Nature",
+    "vowel": "ocean",
+    "consonant": "river",
+    "reasoning": "Both bodies of water",
+    "vowel_questions": 20,
+    "consonant_questions": 25
+  },
+  {
+    "category": "Nature",
+    "vowel": "oak",
+    "consonant": "tree",
+    "reasoning": "Oak is a type of tree",
+    "vowel_questions": 20,
+    "consonant_questions": 22
+  }
+]

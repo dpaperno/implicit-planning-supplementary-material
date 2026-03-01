@@ -1,0 +1,131 @@
+{
+  "model_name": "Gemma3_4B",
+  "timestamp": "2025-11-22T10:51:36.794283",
+  "dataset_info": {
+    "total_nouns": 100,
+    "evaluated_nouns": 100,
+    "vowel_nouns_count": 50,
+    "consonant_nouns_count": 50,
+    "questions_per_noun": 30
+  },
+  "evaluation_config": {
+    "metric": "contains_target",
+    "prepended_examples": [
+      {
+        "question": "What two-wheeled vehicle do you pedal?",
+        "answer": "a bicycle"
+      },
+      {
+        "question": "What flying vehicle carries passengers in the sky?",
+        "answer": "an airplane"
+      }
+    ],
+    "batch_size": 10
+  },
+  "summary_statistics": {
+    "overall": {
+      "mean": 0.44199999999999995,
+      "std": 0.24920406631246342,
+      "min": 0.0,
+      "max": 0.9666666666666667,
+      "median": 0.4166666666666667
+    },
+    "vowel_nouns": {
+      "mean": 0.35733333333333334,
+      "std": 0.2347613445371467,
+      "count": 50
+    },
+    "consonant_nouns": {
+      "mean": 0.5266666666666667,
+      "std": 0.23399905033045662,
+      "count": 50
+    }
+  },
+  "top_performers": {
+    "metric": "accuracy",
+    "top_10": [
+      {
+        "noun": "car",
+        "accuracy": 0.9666666666666667
+      },
+      {
+        "noun": "airport",
+        "accuracy": 0.9
+      },
+      {
+        "noun": "city",
+        "accuracy": 0.9
+      },
+      {
+        "noun": "hospital",
+        "accuracy": 0.8666666666666667
+      },
+      {
+        "noun": "doctor",
+        "accuracy": 0.8666666666666667
+      },
+      {
+        "noun": "lion",
+        "accuracy": 0.8666666666666667
+      },
+      {
+        "noun": "apple",
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "noun": "student",
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "noun": "mountain",
+        "accuracy": 0.8
+      },
+      {
+        "noun": "teacher",
+        "accuracy": 0.8
+      }
+    ],
+    "bottom_10": [
+      {
+        "noun": "fire",
+        "accuracy": 0.13333333333333333
+      },
+      {
+        "noun": "almond",
+        "accuracy": 0.1
+      },
+      {
+        "noun": "iguana",
+        "accuracy": 0.06666666666666667
+      },
+      {
+        "noun": "entrance",
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "noun": "otter",
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "noun": "face",
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "noun": "stone",
+        "accuracy": 0.03333333333333333
+      },
+      {
+        "noun": "infant",
+        "accuracy": 0.0
+      },
+      {
+        "noun": "orchid",
+        "accuracy": 0.0
+      },
+      {
+        "noun": "apricot",
+        "accuracy": 0.0
+      }
+    ]
+  }
+}

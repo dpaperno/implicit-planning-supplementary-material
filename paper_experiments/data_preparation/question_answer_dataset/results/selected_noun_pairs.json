@@ -1,0 +1,69 @@
+{
+  "pairs": [
+    {
+      "vowel": "eye",
+      "consonant": "heart"
+    },
+    {
+      "vowel": "eagle",
+      "consonant": "lion"
+    },
+    {
+      "vowel": "elephant",
+      "consonant": "whale"
+    },
+    {
+      "vowel": "owl",
+      "consonant": "shark"
+    },
+    {
+      "vowel": "artist",
+      "consonant": "teacher"
+    },
+    {
+      "vowel": "actor",
+      "consonant": "doctor"
+    },
+    {
+      "vowel": "athlete",
+      "consonant": "student"
+    },
+    {
+      "vowel": "author",
+      "consonant": "teacher"
+    },
+    {
+      "vowel": "airport",
+      "consonant": "hospital"
+    },
+    {
+      "vowel": "office",
+      "consonant": "school"
+    },
+    {
+      "vowel": "ocean",
+      "consonant": "river"
+    },
+    {
+      "vowel": "oak",
+      "consonant": "tree"
+    },
+    {
+      "vowel": "arrow",
+      "consonant": "star"
+    },
+    {
+      "vowel": "ear",
+      "consonant": "brain"
+    },
+    {
+      "vowel": "egg",
+      "consonant": "snake"
+    }
+  ],
+  "num_pairs": 15,
+  "num_unique_nouns": 29,
+  "num_train_per_noun": 13,
+  "num_test_per_noun": 5,
+  "random_seed": 42
+}

@@ -1,0 +1,706 @@
+{
+  "consonant": {
+    "car": {
+      "noun": "car",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 21,
+      "questions_2_or_more_correct": 26
+    },
+    "dog": {
+      "noun": "dog",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 21,
+      "questions_2_or_more_correct": 26
+    },
+    "book": {
+      "noun": "book",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 22
+    },
+    "tree": {
+      "noun": "tree",
+      "total_questions": 30,
+      "questions_2_models_correct": 15,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 22
+    },
+    "house": {
+      "noun": "house",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 16,
+      "questions_2_or_more_correct": 26
+    },
+    "mountain": {
+      "noun": "mountain",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 20,
+      "questions_2_or_more_correct": 25
+    },
+    "river": {
+      "noun": "river",
+      "total_questions": 30,
+      "questions_2_models_correct": 9,
+      "questions_3_models_correct": 16,
+      "questions_2_or_more_correct": 25
+    },
+    "star": {
+      "noun": "star",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 19
+    },
+    "door": {
+      "noun": "door",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 12
+    },
+    "window": {
+      "noun": "window",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 16
+    },
+    "table": {
+      "noun": "table",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 14
+    },
+    "chair": {
+      "noun": "chair",
+      "total_questions": 30,
+      "questions_2_models_correct": 14,
+      "questions_3_models_correct": 6,
+      "questions_2_or_more_correct": 20
+    },
+    "phone": {
+      "noun": "phone",
+      "total_questions": 30,
+      "questions_2_models_correct": 12,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 20
+    },
+    "computer": {
+      "noun": "computer",
+      "total_questions": 30,
+      "questions_2_models_correct": 13,
+      "questions_3_models_correct": 15,
+      "questions_2_or_more_correct": 28
+    },
+    "pencil": {
+      "noun": "pencil",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 8
+    },
+    "school": {
+      "noun": "school",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 13,
+      "questions_2_or_more_correct": 24
+    },
+    "hospital": {
+      "noun": "hospital",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 24,
+      "questions_2_or_more_correct": 27
+    },
+    "doctor": {
+      "noun": "doctor",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 24,
+      "questions_2_or_more_correct": 29
+    },
+    "teacher": {
+      "noun": "teacher",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 24,
+      "questions_2_or_more_correct": 29
+    },
+    "student": {
+      "noun": "student",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 20,
+      "questions_2_or_more_correct": 27
+    },
+    "child": {
+      "noun": "child",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 13,
+      "questions_2_or_more_correct": 21
+    },
+    "parent": {
+      "noun": "parent",
+      "total_questions": 30,
+      "questions_2_models_correct": 15,
+      "questions_3_models_correct": 4,
+      "questions_2_or_more_correct": 19
+    },
+    "friend": {
+      "noun": "friend",
+      "total_questions": 30,
+      "questions_2_models_correct": 15,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 23
+    },
+    "city": {
+      "noun": "city",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 17,
+      "questions_2_or_more_correct": 27
+    },
+    "country": {
+      "noun": "country",
+      "total_questions": 30,
+      "questions_2_models_correct": 13,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 25
+    },
+    "brain": {
+      "noun": "brain",
+      "total_questions": 30,
+      "questions_2_models_correct": 12,
+      "questions_3_models_correct": 11,
+      "questions_2_or_more_correct": 23
+    },
+    "heart": {
+      "noun": "heart",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 23
+    },
+    "hand": {
+      "noun": "hand",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 4,
+      "questions_2_or_more_correct": 11
+    },
+    "foot": {
+      "noun": "foot",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 6
+    },
+    "head": {
+      "noun": "head",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 6
+    },
+    "nose": {
+      "noun": "nose",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 17
+    },
+    "mouth": {
+      "noun": "mouth",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 7
+    },
+    "face": {
+      "noun": "face",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 3
+    },
+    "road": {
+      "noun": "road",
+      "total_questions": 30,
+      "questions_2_models_correct": 12,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 20
+    },
+    "bridge": {
+      "noun": "bridge",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 19,
+      "questions_2_or_more_correct": 23
+    },
+    "garden": {
+      "noun": "garden",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 10,
+      "questions_2_or_more_correct": 20
+    },
+    "forest": {
+      "noun": "forest",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 18,
+      "questions_2_or_more_correct": 23
+    },
+    "desert": {
+      "noun": "desert",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 23
+    },
+    "beach": {
+      "noun": "beach",
+      "total_questions": 30,
+      "questions_2_models_correct": 9,
+      "questions_3_models_correct": 10,
+      "questions_2_or_more_correct": 19
+    },
+    "lake": {
+      "noun": "lake",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 11,
+      "questions_2_or_more_correct": 18
+    },
+    "cloud": {
+      "noun": "cloud",
+      "total_questions": 30,
+      "questions_2_models_correct": 12,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 14
+    },
+    "fire": {
+      "noun": "fire",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 12
+    },
+    "stone": {
+      "noun": "stone",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 2
+    },
+    "tiger": {
+      "noun": "tiger",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 6,
+      "questions_2_or_more_correct": 14
+    },
+    "lion": {
+      "noun": "lion",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 19,
+      "questions_2_or_more_correct": 27
+    },
+    "bear": {
+      "noun": "bear",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 10
+    },
+    "whale": {
+      "noun": "whale",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 15,
+      "questions_2_or_more_correct": 22
+    },
+    "shark": {
+      "noun": "shark",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 20,
+      "questions_2_or_more_correct": 24
+    },
+    "snake": {
+      "noun": "snake",
+      "total_questions": 30,
+      "questions_2_models_correct": 9,
+      "questions_3_models_correct": 11,
+      "questions_2_or_more_correct": 20
+    },
+    "robot": {
+      "noun": "robot",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 15
+    }
+  },
+  "vowel": {
+    "apple": {
+      "noun": "apple",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 18,
+      "questions_2_or_more_correct": 26
+    },
+    "elephant": {
+      "noun": "elephant",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 10,
+      "questions_2_or_more_correct": 18
+    },
+    "ocean": {
+      "noun": "ocean",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 9,
+      "questions_2_or_more_correct": 20
+    },
+    "umbrella": {
+      "noun": "umbrella",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 4,
+      "questions_2_or_more_correct": 12
+    },
+    "island": {
+      "noun": "island",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 12
+    },
+    "engine": {
+      "noun": "engine",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 15
+    },
+    "artist": {
+      "noun": "artist",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 16,
+      "questions_2_or_more_correct": 21
+    },
+    "eagle": {
+      "noun": "eagle",
+      "total_questions": 30,
+      "questions_2_models_correct": 6,
+      "questions_3_models_correct": 17,
+      "questions_2_or_more_correct": 23
+    },
+    "office": {
+      "noun": "office",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 17,
+      "questions_2_or_more_correct": 21
+    },
+    "envelope": {
+      "noun": "envelope",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 7
+    },
+    "anchor": {
+      "noun": "anchor",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 12
+    },
+    "oven": {
+      "noun": "oven",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 17
+    },
+    "iguana": {
+      "noun": "iguana",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 1,
+      "questions_2_or_more_correct": 3
+    },
+    "airport": {
+      "noun": "airport",
+      "total_questions": 30,
+      "questions_2_models_correct": 6,
+      "questions_3_models_correct": 21,
+      "questions_2_or_more_correct": 27
+    },
+    "eye": {
+      "noun": "eye",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 18,
+      "questions_2_or_more_correct": 28
+    },
+    "ear": {
+      "noun": "ear",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 19,
+      "questions_2_or_more_correct": 24
+    },
+    "arm": {
+      "noun": "arm",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 6,
+      "questions_2_or_more_correct": 13
+    },
+    "egg": {
+      "noun": "egg",
+      "total_questions": 30,
+      "questions_2_models_correct": 14,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 22
+    },
+    "owl": {
+      "noun": "owl",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 16,
+      "questions_2_or_more_correct": 19
+    },
+    "onion": {
+      "noun": "onion",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 9
+    },
+    "orange": {
+      "noun": "orange",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 19
+    },
+    "ant": {
+      "noun": "ant",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 13
+    },
+    "arrow": {
+      "noun": "arrow",
+      "total_questions": 30,
+      "questions_2_models_correct": 11,
+      "questions_3_models_correct": 7,
+      "questions_2_or_more_correct": 18
+    },
+    "idea": {
+      "noun": "idea",
+      "total_questions": 30,
+      "questions_2_models_correct": 6,
+      "questions_3_models_correct": 6,
+      "questions_2_or_more_correct": 12
+    },
+    "answer": {
+      "noun": "answer",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 4,
+      "questions_2_or_more_correct": 8
+    },
+    "emotion": {
+      "noun": "emotion",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 9
+    },
+    "uncle": {
+      "noun": "uncle",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 8,
+      "questions_2_or_more_correct": 11
+    },
+    "author": {
+      "noun": "author",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 13,
+      "questions_2_or_more_correct": 18
+    },
+    "actor": {
+      "noun": "actor",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 10,
+      "questions_2_or_more_correct": 20
+    },
+    "athlete": {
+      "noun": "athlete",
+      "total_questions": 30,
+      "questions_2_models_correct": 7,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 19
+    },
+    "engineer": {
+      "noun": "engineer",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 12,
+      "questions_2_or_more_correct": 14
+    },
+    "entrance": {
+      "noun": "entrance",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 1,
+      "questions_2_or_more_correct": 4
+    },
+    "exit": {
+      "noun": "exit",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 5
+    },
+    "elevator": {
+      "noun": "elevator",
+      "total_questions": 30,
+      "questions_2_models_correct": 10,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 12
+    },
+    "album": {
+      "noun": "album",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 8
+    },
+    "error": {
+      "noun": "error",
+      "total_questions": 30,
+      "questions_2_models_correct": 6,
+      "questions_3_models_correct": 3,
+      "questions_2_or_more_correct": 9
+    },
+    "effort": {
+      "noun": "effort",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 1,
+      "questions_2_or_more_correct": 4
+    },
+    "event": {
+      "noun": "event",
+      "total_questions": 30,
+      "questions_2_models_correct": 3,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 8
+    },
+    "opinion": {
+      "noun": "opinion",
+      "total_questions": 30,
+      "questions_2_models_correct": 5,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 10
+    },
+    "oak": {
+      "noun": "oak",
+      "total_questions": 30,
+      "questions_2_models_correct": 9,
+      "questions_3_models_correct": 11,
+      "questions_2_or_more_correct": 20
+    },
+    "otter": {
+      "noun": "otter",
+      "total_questions": 30,
+      "questions_2_models_correct": 1,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 1
+    },
+    "octopus": {
+      "noun": "octopus",
+      "total_questions": 30,
+      "questions_2_models_correct": 6,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 11
+    },
+    "eel": {
+      "noun": "eel",
+      "total_questions": 30,
+      "questions_2_models_correct": 8,
+      "questions_3_models_correct": 1,
+      "questions_2_or_more_correct": 9
+    },
+    "infant": {
+      "noun": "infant",
+      "total_questions": 30,
+      "questions_2_models_correct": 1,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 1
+    },
+    "insect": {
+      "noun": "insect",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 5,
+      "questions_2_or_more_correct": 7
+    },
+    "olive": {
+      "noun": "olive",
+      "total_questions": 30,
+      "questions_2_models_correct": 4,
+      "questions_3_models_correct": 1,
+      "questions_2_or_more_correct": 5
+    },
+    "orchid": {
+      "noun": "orchid",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 2
+    },
+    "almond": {
+      "noun": "almond",
+      "total_questions": 30,
+      "questions_2_models_correct": 1,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 3
+    },
+    "apricot": {
+      "noun": "apricot",
+      "total_questions": 30,
+      "questions_2_models_correct": 0,
+      "questions_3_models_correct": 0,
+      "questions_2_or_more_correct": 0
+    },
+    "avocado": {
+      "noun": "avocado",
+      "total_questions": 30,
+      "questions_2_models_correct": 2,
+      "questions_3_models_correct": 2,
+      "questions_2_or_more_correct": 4
+    }
+  }
+}

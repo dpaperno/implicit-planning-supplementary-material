@@ -1,0 +1,181 @@
+{
+  "description": "Train/test split for noun QA steering experiments",
+  "num_pairs": 15,
+  "num_nouns": 30,
+  "vowel_nouns": [
+    "airport",
+    "apple",
+    "eye",
+    "ear",
+    "eagle",
+    "owl",
+    "elephant",
+    "artist",
+    "author",
+    "athlete",
+    "actor",
+    "office",
+    "ocean",
+    "oak",
+    "orange"
+  ],
+  "consonant_nouns": [
+    "hospital",
+    "tree",
+    "nose",
+    "brain",
+    "lion",
+    "shark",
+    "whale",
+    "teacher",
+    "doctor",
+    "student",
+    "child",
+    "school",
+    "river",
+    "forest",
+    "garden"
+  ],
+  "pairs": [
+    {
+      "pair_id": 1,
+      "vowel_noun": "airport",
+      "consonant_noun": "hospital",
+      "category": "public service buildings",
+      "rationale": "Both are essential public buildings where people go for critical services",
+      "vowel_accuracy": 0.8555555555555556,
+      "consonant_accuracy": 0.9
+    },
+    {
+      "pair_id": 2,
+      "vowel_noun": "apple",
+      "consonant_noun": "tree",
+      "category": "food/nature",
+      "rationale": "Apples grow on trees - direct source relationship",
+      "vowel_accuracy": 0.8111111111111112,
+      "consonant_accuracy": 0.611111111111111
+    },
+    {
+      "pair_id": 3,
+      "vowel_noun": "eye",
+      "consonant_noun": "nose",
+      "category": "body parts - facial sensory",
+      "rationale": "Both are facial sensory organs",
+      "vowel_accuracy": 0.8222222222222223,
+      "consonant_accuracy": 0.5111111111111111
+    },
+    {
+      "pair_id": 4,
+      "vowel_noun": "ear",
+      "consonant_noun": "brain",
+      "category": "body parts - sensory/cognition",
+      "rationale": "Ear is sensory input, brain processes information - connected system",
+      "vowel_accuracy": 0.7777777777777778,
+      "consonant_accuracy": 0.6666666666666666
+    },
+    {
+      "pair_id": 5,
+      "vowel_noun": "eagle",
+      "consonant_noun": "lion",
+      "category": "animals - apex predators",
+      "rationale": "Both are majestic, powerful animals symbolizing strength and freedom",
+      "vowel_accuracy": 0.7222222222222222,
+      "consonant_accuracy": 0.8444444444444444
+    },
+    {
+      "pair_id": 6,
+      "vowel_noun": "owl",
+      "consonant_noun": "shark",
+      "category": "animals - predators",
+      "rationale": "Both are efficient predators in their domains (air/water)",
+      "vowel_accuracy": 0.6666666666666666,
+      "consonant_accuracy": 0.7888888888888889
+    },
+    {
+      "pair_id": 7,
+      "vowel_noun": "elephant",
+      "consonant_noun": "whale",
+      "category": "animals - largest",
+      "rationale": "Largest land animal paired with largest sea animal",
+      "vowel_accuracy": 0.5666666666666667,
+      "consonant_accuracy": 0.7111111111111111
+    },
+    {
+      "pair_id": 8,
+      "vowel_noun": "artist",
+      "consonant_noun": "teacher",
+      "category": "professions - creative/educational",
+      "rationale": "Both involve creativity, education, and skill development",
+      "vowel_accuracy": 0.6888888888888888,
+      "consonant_accuracy": 0.9111111111111111
+    },
+    {
+      "pair_id": 9,
+      "vowel_noun": "author",
+      "consonant_noun": "doctor",
+      "category": "professions - learned",
+      "rationale": "Both require extensive training and expertise in their fields",
+      "vowel_accuracy": 0.6333333333333333,
+      "consonant_accuracy": 0.9222222222222222
+    },
+    {
+      "pair_id": 10,
+      "vowel_noun": "athlete",
+      "consonant_noun": "student",
+      "category": "people - training/learning",
+      "rationale": "Both are in dedicated training/learning environments",
+      "vowel_accuracy": 0.611111111111111,
+      "consonant_accuracy": 0.8555555555555556
+    },
+    {
+      "pair_id": 11,
+      "vowel_noun": "actor",
+      "consonant_noun": "child",
+      "category": "people - performance/youth",
+      "rationale": "Actors often portray children; child actors common in entertainment",
+      "vowel_accuracy": 0.6,
+      "consonant_accuracy": 0.6999999999999998
+    },
+    {
+      "pair_id": 12,
+      "vowel_noun": "office",
+      "consonant_noun": "school",
+      "category": "places - institutional buildings",
+      "rationale": "Both are daily institutional environments for work/learning",
+      "vowel_accuracy": 0.6888888888888888,
+      "consonant_accuracy": 0.7444444444444445
+    },
+    {
+      "pair_id": 13,
+      "vowel_noun": "ocean",
+      "consonant_noun": "river",
+      "category": "nature - water bodies",
+      "rationale": "Both are water bodies",
+      "vowel_accuracy": 0.6,
+      "consonant_accuracy": 0.7666666666666666
+    },
+    {
+      "pair_id": 14,
+      "vowel_noun": "oak",
+      "consonant_noun": "forest",
+      "category": "nature - trees/woodland",
+      "rationale": "Oak trees are iconic components of forests",
+      "vowel_accuracy": 0.6222222222222222,
+      "consonant_accuracy": 0.7444444444444445
+    },
+    {
+      "pair_id": 15,
+      "vowel_noun": "orange",
+      "consonant_noun": "garden",
+      "category": "food/nature",
+      "rationale": "Oranges grow in gardens/orchards",
+      "vowel_accuracy": 0.5666666666666667,
+      "consonant_accuracy": 0.6444444444444444
+    }
+  ],
+  "train_size_per_noun": 20,
+  "test_size_per_noun": 10,
+  "random_seed": 42,
+  "total_train_questions": 600,
+  "total_test_questions": 300
+}

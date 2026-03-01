@@ -1,0 +1,252 @@
+[
+  {
+    "noun": "doctor",
+    "num_good_questions": 29,
+    "total_questions": 30
+  },
+  {
+    "noun": "teacher",
+    "num_good_questions": 29,
+    "total_questions": 30
+  },
+  {
+    "noun": "computer",
+    "num_good_questions": 28,
+    "total_questions": 30
+  },
+  {
+    "noun": "hospital",
+    "num_good_questions": 27,
+    "total_questions": 30
+  },
+  {
+    "noun": "student",
+    "num_good_questions": 27,
+    "total_questions": 30
+  },
+  {
+    "noun": "city",
+    "num_good_questions": 27,
+    "total_questions": 30
+  },
+  {
+    "noun": "lion",
+    "num_good_questions": 27,
+    "total_questions": 30
+  },
+  {
+    "noun": "car",
+    "num_good_questions": 26,
+    "total_questions": 30
+  },
+  {
+    "noun": "dog",
+    "num_good_questions": 26,
+    "total_questions": 30
+  },
+  {
+    "noun": "house",
+    "num_good_questions": 26,
+    "total_questions": 30
+  },
+  {
+    "noun": "mountain",
+    "num_good_questions": 25,
+    "total_questions": 30
+  },
+  {
+    "noun": "river",
+    "num_good_questions": 25,
+    "total_questions": 30
+  },
+  {
+    "noun": "country",
+    "num_good_questions": 25,
+    "total_questions": 30
+  },
+  {
+    "noun": "school",
+    "num_good_questions": 24,
+    "total_questions": 30
+  },
+  {
+    "noun": "shark",
+    "num_good_questions": 24,
+    "total_questions": 30
+  },
+  {
+    "noun": "friend",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "brain",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "heart",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "bridge",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "forest",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "desert",
+    "num_good_questions": 23,
+    "total_questions": 30
+  },
+  {
+    "noun": "book",
+    "num_good_questions": 22,
+    "total_questions": 30
+  },
+  {
+    "noun": "tree",
+    "num_good_questions": 22,
+    "total_questions": 30
+  },
+  {
+    "noun": "whale",
+    "num_good_questions": 22,
+    "total_questions": 30
+  },
+  {
+    "noun": "child",
+    "num_good_questions": 21,
+    "total_questions": 30
+  },
+  {
+    "noun": "chair",
+    "num_good_questions": 20,
+    "total_questions": 30
+  },
+  {
+    "noun": "phone",
+    "num_good_questions": 20,
+    "total_questions": 30
+  },
+  {
+    "noun": "road",
+    "num_good_questions": 20,
+    "total_questions": 30
+  },
+  {
+    "noun": "garden",
+    "num_good_questions": 20,
+    "total_questions": 30
+  },
+  {
+    "noun": "snake",
+    "num_good_questions": 20,
+    "total_questions": 30
+  },
+  {
+    "noun": "star",
+    "num_good_questions": 19,
+    "total_questions": 30
+  },
+  {
+    "noun": "parent",
+    "num_good_questions": 19,
+    "total_questions": 30
+  },
+  {
+    "noun": "beach",
+    "num_good_questions": 19,
+    "total_questions": 30
+  },
+  {
+    "noun": "lake",
+    "num_good_questions": 18,
+    "total_questions": 30
+  },
+  {
+    "noun": "nose",
+    "num_good_questions": 17,
+    "total_questions": 30
+  },
+  {
+    "noun": "window",
+    "num_good_questions": 16,
+    "total_questions": 30
+  },
+  {
+    "noun": "robot",
+    "num_good_questions": 15,
+    "total_questions": 30
+  },
+  {
+    "noun": "table",
+    "num_good_questions": 14,
+    "total_questions": 30
+  },
+  {
+    "noun": "cloud",
+    "num_good_questions": 14,
+    "total_questions": 30
+  },
+  {
+    "noun": "tiger",
+    "num_good_questions": 14,
+    "total_questions": 30
+  },
+  {
+    "noun": "door",
+    "num_good_questions": 12,
+    "total_questions": 30
+  },
+  {
+    "noun": "fire",
+    "num_good_questions": 12,
+    "total_questions": 30
+  },
+  {
+    "noun": "hand",
+    "num_good_questions": 11,
+    "total_questions": 30
+  },
+  {
+    "noun": "bear",
+    "num_good_questions": 10,
+    "total_questions": 30
+  },
+  {
+    "noun": "pencil",
+    "num_good_questions": 8,
+    "total_questions": 30
+  },
+  {
+    "noun": "mouth",
+    "num_good_questions": 7,
+    "total_questions": 30
+  },
+  {
+    "noun": "foot",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "head",
+    "num_good_questions": 6,
+    "total_questions": 30
+  },
+  {
+    "noun": "face",
+    "num_good_questions": 3,
+    "total_questions": 30
+  },
+  {
+    "noun": "stone",
+    "num_good_questions": 2,
+    "total_questions": 30
+  }
+]
